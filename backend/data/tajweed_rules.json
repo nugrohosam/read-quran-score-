@@ -1,0 +1,89 @@
+{
+  "rules": {
+    "ghunnah": {
+      "name": "Ghunnah",
+      "description": "Nasal sound produced from the nose",
+      "duration_min": 0.15,
+      "duration_max": 0.3,
+      "letters": ["ن", "م"],
+      "color": "#3498db"
+    },
+    "ikhfa": {
+      "name": "Ikhfa",
+      "description": "Hiding the noon sound between noon and clear pronunciation",
+      "letters": ["ت", "ث", "د", "ذ", "ر", "ز", "س", "ش", "ص", "ض", "ط", "ظ", "ف", "ق", "ك"],
+      "color": "#2ecc71"
+    },
+    "idgham": {
+      "name": "Idgham",
+      "description": "Merging noon into following letter",
+      "letters": ["ي", "ر", "م", "ل", "و", "ن"],
+      "color": "#e74c3c"
+    },
+    "iqlab": {
+      "name": "Iqlab",
+      "description": "Converting noon sound to 'meem' sound",
+      "letters": ["ب"],
+      "color": "#9b59b6"
+    },
+    "qalqalah": {
+      "name": "Qalqalah",
+      "description": "Echo sound on certain letters when sukun",
+      "letters": ["ق", "ط", "ب", "ج", "د"],
+      "intensity_min": 0.7,
+      "color": "#f39c12"
+    },
+    "madd_asli": {
+      "name": "Madd Asli",
+      "description": "Natural prolongation (1 harakah)",
+      "duration_min": 0.3,
+      "duration_max": 0.5,
+      "count": 1,
+      "color": "#1abc9c"
+    },
+    "madd_wajib": {
+      "name": "Madd Wajib",
+      "description": "Obligatory prolongation (2-3 harakat)",
+      "duration_min": 0.6,
+      "duration_max": 1.0,
+      "count": 3,
+      "color": "#e67e22"
+    },
+    "madd_jaiz": {
+      "name": "Madd Jaiz",
+      "description": "Permissible prolongation (2-5 harakat)",
+      "duration_min": 0.6,
+      "duration_max": 2.5,
+      "count": 5,
+      "color": "#16a085"
+    },
+    "tafkheem": {
+      "name": "Tafkheem",
+      "description": "Velarization/heavy pronunciation",
+      "letters": ["ص", "ض", "ط", "ظ", "ق", "غ", "خ", "ر"],
+      "color": "#c0392b"
+    },
+    "tarqiq": {
+      "name": "Tarqiq",
+      "description": "Thin/light pronunciation",
+      "letters": ["ر", "ل", "ا", "د"],
+      "color": "#7f8c8d"
+    },
+    "hamzat_qat": {
+      "name": "Hamzat Qat'",
+      "description": "Cutting hamza (stopping)",
+      "color": "#8e44ad"
+    },
+    "hamzat_wasl": {
+      "name": "Hamzat Wasl",
+      "description": "Connecting hamza (joining)",
+      "color": "#27ae60"
+    },
+    "waqf": {
+      "name": "Waqf",
+      "description": "Stopping pause",
+      "min_duration": 0.5,
+      "color": "#34495e"
+    }
+  }
+}

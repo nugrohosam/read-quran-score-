@@ -1,0 +1,87 @@
+{
+  "makhraj_categories": {
+    "al_halq": {
+      "name": "Al-Halq (Throat)",
+      "description": "Deepest part of the throat",
+      "formant_pattern": {
+        "f1_range": [300, 500],
+        "f2_range": [800, 1200]
+      },
+      "letters": ["أ", "ه", "ع", "ح", "غ", "خ"]
+    },
+    "al_lisan": {
+      "name": "Al-Lisaan (Tongue)",
+      "description": "Different parts of the tongue",
+      "formant_pattern": {
+        "f1_range": [400, 800],
+        "f2_range": [1200, 2000]
+      },
+      "letters": ["ق", "ك", "ل", "ن", "ر", "ت", "د", "ط", "س", "ص", "ذ", "ز", "ش", "ض", "ظ", "ي"]
+    },
+    "ash_shafatan": {
+      "name": "Ash-Shafatan (Lips)",
+      "description": "The two lips",
+      "formant_pattern": {
+        "f1_range": [250, 400],
+        "f2_range": [1500, 2500]
+      },
+      "letters": ["ب", "م", "و", "ف"]
+    },
+    "al_khayshum": {
+      "name": "Al-Khayshum (Nasal cavity)",
+      "description": "Nasal cavity",
+      "formant_pattern": {
+        "f1_range": [200, 350],
+        "f2_range": [1000, 1500],
+        "nasal_strength": 0.7
+      },
+      "letters": ["ن", "م"]
+    },
+    "al_jawf": {
+      "name": "Al-Jawf (Chest/Empty space)",
+      "description": "Empty space in mouth for long vowels",
+      "formant_pattern": {
+        "f1_range": [300, 600],
+        "f2_range": [1000, 1800],
+        "duration": 1.0
+      },
+      "letters": ["ا", "و", "ي"]
+    }
+  },
+  "letter_mappings": {
+    "ا": "al_jawf",
+    "ب": "ash_shafatan",
+    "ت": "al_lisan",
+    "ث": "al_lisan",
+    "ج": "al_lisan",
+    "ح": "al_halq",
+    "خ": "al_halq",
+    "د": "al_lisan",
+    "ذ": "al_lisan",
+    "ر": "al_lisan",
+    "ز": "al_lisan",
+    "س": "al_lisan",
+    "ش": "al_lisan",
+    "ص": "al_lisan",
+    "ض": "al_lisan",
+    "ط": "al_lisan",
+    "ظ": "al_lisan",
+    "ع": "al_halq",
+    "غ": "al_halq",
+    "ف": "ash_shafatan",
+    "ق": "al_lisan",
+    "ك": "al_lisan",
+    "ل": "al_lisan",
+    "م": "ash_shafatan",
+    "ن": "al_lisan",
+    "ه": "al_halq",
+    "و": "ash_shafatan",
+    "ي": "al_lisan",
+    "ء": "al_halq",
+    "إ": "al_halq",
+    "أ": "al_halq",
+    "آ": "al_jawf",
+    "ٱ": "al_lisan",
+    "ؤ": "ash_shafatan"
+  }
+}
